@@ -1,7 +1,7 @@
 site_name: Spark
 site_author: Rudra Sarker
 site_description: Lightweight Python toolkit for OSS project foundations — validate repository structure, assess project maturity, scaffold new projects, and score codebase quality.
-site_url: https://rudra496.github.io/spark/
+site_url: https://rudrasarker.is-a.dev/spark/
 repo_url: https://github.com/rudra496/spark
 repo_name: rudra496/spark
 edit_uri: edit/main/docs/
